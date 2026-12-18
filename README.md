@@ -4,6 +4,8 @@ A React text utility for analysing and transforming text.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-7F5AF0?style=flat-square)
 
+**Live demo:** https://muneeb759.github.io/Textbara/
+
 ## Features
 
 - Live character, word and sentence counts
